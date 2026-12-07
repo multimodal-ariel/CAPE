@@ -1,0 +1,17 @@
+/data/
+/outputs/
+/.venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+*.log
+.env
+*.pkl
+*.npz
+*.h5
+/checkpoints/*
+!/checkpoints/.gitkeep
+initial_masks.json
+*.keras
+*.ckpt

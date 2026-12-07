@@ -1,0 +1,30 @@
+{
+  "clusters": 100,
+  "alphas": [
+    0.0009,
+    0.002,
+    0.006,
+    0.008,
+    0.01,
+    0.02,
+    0.03
+  ],
+  "classes": 10,
+  "nearest_members": 0,
+  "mod_cost": [
+    1,
+    1
+  ],
+  "hidden_dim": 10,
+  "embedding_dim": 32,
+  "embedding_hidden_layers": 4,
+  "embedding_activation": "relu",
+  "epochs": 100,
+  "batch_size": 128,
+  "masksper_train": 128,
+  "masksper_val": 5,
+  "mask_ratio": 1,
+  "embedding_num_masks": 1000,
+  "initial_search_queries": 10,
+  "initial_search_plans": 1000
+}

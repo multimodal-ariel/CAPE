@@ -1,0 +1,34 @@
+{
+  "clusters": 50,
+  "alphas": [
+    0.0007,
+    0.001,
+    0.003,
+    0.006,
+    0.01,
+    0.05,
+    0.07
+  ],
+  "classes": 3,
+  "nearest_members": 0,
+  "mod_cost": [
+    1,
+    1,
+    0.5,
+    0.5
+  ],
+  "hidden_dim": 10,
+  "embedding_dim": 32,
+  "epochs": 150,
+  "batch_size": 32,
+  "masksper_train": 128,
+  "masksper_val": 5,
+  "mask_ratio": 0.8,
+  "embedding_num_masks": 1000,
+  "predictor_batch_size": 2048,
+  "predictor_epochs": 100,
+  "embedding_hidden_layers": 4,
+  "embedding_activation": "relu",
+  "initial_search_queries": 50,
+  "initial_search_plans": 1000
+}
